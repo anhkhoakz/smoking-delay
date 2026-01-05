@@ -10,7 +10,7 @@
     crossterm = "0.29.0"
     ratatui = "0.29.0"
     color-eyre = "0.6.3"
-    tokio = { version = "1.0", features = ["full"] }
+    tokio = { version = "1.49", features = ["full"] }
     chrono = "0.4"
 
 [profile.release]
